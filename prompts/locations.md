@@ -20,6 +20,16 @@ Use these as the location part of a shot prompt, or alone (plus the style block)
 small mountain village of dark stone houses with glowing forge chimneys, at the foot of a smoking volcano, ember particles drifting in the evening air
 ```
 
+**Emberfall square — Awakening Ceremony**
+```
+village square of dark stone at dusk, crowd gathered in a circle, torches on iron poles, the Aether Crystal on its carved pedestal at the center, glowing forge chimneys and a smoking volcano behind, ember particles drifting in the air
+```
+
+**Titan Mountains seen from Emberfall**
+```
+far on the horizon, an impossibly tall jagged mountain range silhouetted against a deep orange and violet dusk sky
+```
+
 **Torvin's forge**
 ```
 cramped stone blacksmith forge, glowing furnace, anvil, hammers and tongs on the walls, sparks and warm orange firelight, soot-covered beams

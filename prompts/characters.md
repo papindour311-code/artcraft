@@ -1,6 +1,6 @@
 # Character prompts
 
-Source: [`canon/01_bible_addendum_v1.1.md`](../canon/01_bible_addendum_v1.1.md) §2. If the two ever differ, the canon wins: fix this file.
+Source: [`canon/01_bible_addendum.md`](../canon/01_bible_addendum.md) §2. If the two ever differ, the canon wins: fix this file.
 
 **Rule:** copy the LOCK word for word. Never paraphrase it, never drop a detail.
 
@@ -104,6 +104,41 @@ Master Torvin, old dwarf blacksmith, long braided white beard, bald head, burn-s
 ```
 King Aldric of Solaria, middle-aged king, golden crown, short greying blond beard, white and gold royal robes, stern face
 ```
+
+**ELDER MAREN** — Keeper of the Crystal (Emberfall)
+```
+Elder Maren, elderly woman, long silver hair in a single braid, deep-set grey eyes, weathered tan skin, long dark red ceremonial robe embroidered with golden flame patterns, carved wooden staff topped with a small clear crystal
+```
+
+**EMBERFALL VILLAGERS** (crowd)
+```
+villagers of Emberfall, men and women of all ages in simple wool and leather clothes, soot-stained aprons, a few blacksmiths
+```
+
+## Variants
+
+**KAEL — pendant hidden** (S01E01 and any scene where the pendant must stay unseen). Same LOCK, pendant replaced by its cord:
+```
+Kael, 18-year-old young man, lean athletic build, light tan skin with faint soot marks, messy jet-black hair, bright blue eyes, small thin scar above his left eyebrow, brown leather tunic, leather bracers, dark blue hooded cloak, brown leather boots, a thin leather cord around his neck disappearing under his tunic
+```
+When the hidden pendant glows: add `a faint cyan glow shining through the leather of his tunic at his chest`.
+
+## Creatures and objects
+
+**THE ANCIENT DRAGON** (Season 1: never fully shown)
+```
+colossal ancient dragon asleep inside a giant translucent crystal, only the outline of its huge horned head visible in the darkness, dark bronze scales
+```
+Eye close-up:
+```
+enormous reptilian eye with a glowing golden iris and a vertical slit pupil, dark bronze scales around it, reflecting pulsing cyan light
+```
+
+**THE AETHER CRYSTAL** (Awakening Ceremony)
+```
+the Aether Crystal, a tall clear crystal obelisk about two meters high standing on a round carved stone pedestal, soft white inner glow
+```
+Element colors when touched: fire `red`, light `gold`, nature `green`, ice `ice blue`, lightning `white-blue`, water `deep blue`, shadow `violet`.
 
 ## Group shots
 

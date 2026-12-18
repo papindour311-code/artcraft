@@ -1,4 +1,6 @@
-# THE CHRONICLES OF AETHERIA — BIBLE ADDENDUM v1.1
+# THE CHRONICLES OF AETHERIA — BIBLE ADDENDUM v1.2
+
+> v1.2 (Episode 1): §1.7 rewritten, §1.8 added, Elder Maren added to secondary characters.
 
 > Complète la Series Bible v1.0 sans la contredire. Bible v1.0 + cet addendum = canon officiel.
 
@@ -62,8 +64,19 @@ A commoner blacksmith and a princess: a slow burn with no explicit romance.
 
 Secondary thread: **Darius has a silent admiration for Elia** (comic and touching moments).
 
-### 1.7 Kael's Awakening
-Kael has just turned 18. His **Awakening Ceremony "fails"**: no element appears, and he is mocked. That is the starting point of "The Forgotten Power". *(To align with the existing Episode 1.)*
+### 1.7 The Awakening Ceremony (Episode 1)
+- Every village holds an **Awakening Ceremony** for those turning 18. In Emberfall it takes place at dusk in the village square, around the **Aether Crystal**: a tall clear crystal obelisk on a carved stone pedestal.
+- The ceremony is led by **Elder Maren, Keeper of the Crystal**. She is **not** a Guardian: the Guardians have all been gone for 3,000 years, and the title "Guardian" stays reserved for them and for Kael at the end of the series.
+- When someone touches the crystal, it lights up in the **color of their element** (red for fire, gold for light, ice blue for ice…).
+- **Kael:** the crystal flickers through **every color, one after another**, then goes completely **black**, and every torch in the square goes out. Everyone believes he has no power.
+- **The truth (revealed later):** the crystal can only read elements. Kael's gift is pure Aether, with no element, so the crystal "drowns". The colors were the seven Guardians' elements answering him.
+- Only sign that night: his pendant, hidden under his tunic, glows faint cyan. No one notices.
+
+### 1.8 The Ancient Dragon (mystery from Episode 1)
+- Asleep in crystal in the **Dragon's Nest**, at the heart of the Titan Mountains, visible on the horizon from Emberfall.
+- At the moment of Kael's Awakening, its crystal pulses **cyan** (answering Kael's pure Aether) and the dragon opens its eyes: **golden irises, vertical slit pupils**. It is **not** an Aether Dragon: Nyx remains the last of them.
+- It speaks telepathically; only Kael hears it ("hear dragons"). Its line *"The Guardian has returned…"* recognises the Guardians' gift in Kael.
+- **Season 1:** only its eye, its silhouette in the crystal and its voice. Identity and family revealed in **Arc 5** (it is the one Kael wakes first at the Dragon's Nest).
 
 ---
 
@@ -142,6 +155,7 @@ All of them carry the violet Corrupted Aether glow.
 
 ### RECURRING SECONDARY CHARACTERS
 - **Master Torvin** — `old dwarf blacksmith, long braided white beard, bald head, burn-scarred forearms, heavy leather apron, kind eyes`. Kael's adoptive father, who knows more than he says.
+- **Elder Maren, Keeper of the Crystal** — `elderly woman, long silver hair in a single braid, deep-set grey eyes, weathered tan skin, long dark red ceremonial robe embroidered with golden flame patterns, carved wooden staff topped with a small clear crystal`. Leads Emberfall's Awakening Ceremony. Severe but fair.
 - **King Aldric of Solaria** — `middle-aged king, golden crown, short greying blond beard, white and gold royal robes, stern face`. Lyra's father, protective and suspicious.
 
 ---

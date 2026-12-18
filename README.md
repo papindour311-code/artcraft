@@ -9,11 +9,12 @@ This repo is the **source of truth** for the story and the look. The other produ
 | Path | What |
 |---|---|
 | [`canon/00_series_bible_v1.0.md`](canon/00_series_bible_v1.0.md) | Official series bible |
-| [`canon/01_bible_addendum_v1.1.md`](canon/01_bible_addendum_v1.1.md) | Lore fixes, locked character sheets, production standards |
+| [`canon/01_bible_addendum.md`](canon/01_bible_addendum.md) | Lore fixes, locked character sheets, production standards |
 | [`prompts/style.md`](prompts/style.md) | Global style block, negative prompt, magic color code |
 | [`prompts/characters.md`](prompts/characters.md) | Copy-paste character prompts + reference sheet prompts |
 | [`prompts/locations.md`](prompts/locations.md) | Establishing-shot prompts for kingdoms and legendary places |
 | [`episodes/TEMPLATE.md`](episodes/TEMPLATE.md) | Template for one episode: script, shot list, prompts |
+| [`episodes/S01E01.md`](episodes/S01E01.md) | Episode 1 — The Awakening Ceremony |
 
 ## How to build a prompt
 
